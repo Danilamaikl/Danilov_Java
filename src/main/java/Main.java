@@ -28,5 +28,19 @@ public class Main {
         } else {
             System.out.println("Деление на ноль невозможно!");
         }
+
+        // Задача 2: Сравнение строк
+        System.out.println("/n=== Задача 2: Сравнение строк ===");
+        scanner.nextLine(); // очистка буфера
+        System.out.print("Введите первую строку: ");
+        String str1 = scanner.nextLine();
+        System.out.print("Введите вторую строку: ");
+        String str2 = scanner.nextLine();
+
+        if (str1.equals(str2)) {
+            System.out.println("Строки идентичны");
+        } else {
+            System.out.println("Строки неидентичны");
+        }
     }
 }
