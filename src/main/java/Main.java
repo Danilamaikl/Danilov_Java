@@ -30,7 +30,7 @@ public class Main {
         }
 
         // Задача 2: Сравнение строк
-        System.out.println("/n=== Задача 2: Сравнение строк ===");
+        System.out.println("\n=== Задача 2: Сравнение строк ===");
         scanner.nextLine(); // очистка буфера
         System.out.print("Введите первую строку: ");
         String str1 = scanner.nextLine();
@@ -44,7 +44,7 @@ public class Main {
         }
 
         // Задача 3: чётные числа из массива
-        System.out.println("/n=== Задача 3: Чётные числа ===");
+        System.out.println("\n=== Задача 3: Чётные числа ===");
         int[] numbers = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
         System.out.print("Чётные числа: ");
 
